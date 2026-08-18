@@ -1,0 +1,180 @@
+/* Write your CSS here */
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.main-container {
+  height: 100vh;
+  width: 100vw;
+  background-image: linear-gradient(
+    to right,
+    #ffffff,
+    #cffcf1,
+    #cffcf1,
+    #cffcf1
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+}
+
+.heading {
+  color: #0f172a;
+  font-size: 45px;
+  font-family: Roboto;
+}
+
+.bottom-section {
+  height: 50vh;
+  width: 100vw;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.bottom-left-bg {
+  height: 50vh;
+  width: 50vw;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-holder {
+  background-color: #ffffff;
+  height: 222px;
+  width: 222px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+}
+
+.timer-text {
+  color: #00d9f5;
+  font-size: 39px;
+  font-family: Roboto;
+  margin-bottom: 15px;
+}
+
+.timer-status {
+  font-size: 26px;
+  color: #0f172a;
+}
+
+.bottom-right-section {
+  width: 25vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: Roboto;
+}
+
+.controls {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  height: 25px;
+  width: 25px;
+  margin-right: 10px;
+}
+
+.icon-label {
+  font-size: 29px;
+  font-weight: bold;
+  color: #0f172a;
+  margin-right: 20px;
+}
+
+.timer-heading {
+  color: #1e293b;
+  font-size: 21px;
+  margin-top: 28px;
+  margin-bottom: 18px;
+  font-weight: bold;
+}
+
+.timing-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-value {
+  width: 75px;
+  height: 45px;
+  background-color: #00d9f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  border-radius: 6px;
+}
+
+.reduce-timer-value {
+  margin-right: 20px;
+  font-size: 31px;
+}
+
+.increase-timer-value {
+  margin-left: 20px;
+  font-size: 33px;
+}
+
+.useless-btn {
+  text-align: center;
+  background-color: transparent;
+  border-style: none;
+}
+
+@media screen and (max-width: 577px) {
+  .main-container {
+    height: 125vh;
+  }
+  .heading {
+    font-size: 24px;
+  }
+  .bottom-section {
+    flex-direction: column;
+    justify-content: space-between;
+    height: auto;
+  }
+  /* .bottom-left-bg{
+    width: 85vw;
+    height: 35vh;
+  } */
+  .timer-holder {
+    height: 105px;
+    width: 105px;
+  }
+  .timer-text {
+    font-size: 23px;
+    margin-bottom: 5px;
+  }
+  .timer-status {
+    font-size: 17px;
+  }
+  .icon-label {
+    font-size: 15px;
+  }
+  .timer-heading {
+    font-size: 10px;
+    margin-top: 15px;
+    margin-bottom: 9px;
+  }
+}
